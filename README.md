@@ -103,7 +103,7 @@ The most interesting finding was that D1 and D2 scored above 0.94 on all three g
 
 **What I did:** Used t=160 hash functions and threshold τ=0.7. Found the best (b, r) pair using the S-curve formula `f(s) = 1 − (1 − s^b)^r`, then computed candidate probabilities for all 6 document pairs using both true Jaccard and MinHash signatures.
 
-**Best Parameters Found: b = 10, r = 16** (10 × 16 = 160 ✅)
+**Best Parameters Found: b = 10, r = 16** (10 × 16 = 160)
 
 **All (b, r) factorizations evaluated:**
 
@@ -132,7 +132,7 @@ The most interesting finding was that D1 and D2 scored above 0.94 on all three g
 
 | Pair | True Jaccard | P(candidate) | Above τ? |
 |------|-------------|-------------|---------|
-| D1, D2 | 0.9780 | 1.0000 | ✅ YES |
+| D1, D2 | 0.9780 | 1.0000 | YES |
 | D1, D3 | 0.5804 | 0.0671 | no |
 | D1, D4 | 0.3051 | 0.0001 | no |
 | D2, D3 | 0.5680 | 0.0545 | no |
@@ -143,7 +143,7 @@ The most interesting finding was that D1 and D2 scored above 0.94 on all three g
 
 | Pair | Approx Jaccard | P(candidate) | Above τ? |
 |------|---------------|-------------|---------|
-| D1, D2 | 0.9812 | 1.0000 | ✅ YES |
+| D1, D2 | 0.9812 | 1.0000 | YES |
 | D1, D3 | 0.5875 | 0.0756 | no |
 | D1, D4 | 0.3438 | 0.0004 | no |
 | D2, D3 | 0.5750 | 0.0614 | no |
